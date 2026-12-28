@@ -11,6 +11,8 @@ permissions:
   contents: read
 
 on:
+  push:
+    branches: [test/ci-intel-cross]
   workflow_dispatch:
     inputs:
       runner:
