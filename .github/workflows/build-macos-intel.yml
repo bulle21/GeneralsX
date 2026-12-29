@@ -11,6 +11,8 @@ permissions:
   contents: read
 
 on:
+  push:
+    branches: [test/ci-no-ccache-arm]
   workflow_dispatch:
     inputs:
       runner:
